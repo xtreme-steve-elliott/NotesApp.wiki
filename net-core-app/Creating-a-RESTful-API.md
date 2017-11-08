@@ -149,6 +149,8 @@ Congratulations! You now have a working API.
 
 **Git Tag:** [creating-a-restful-api](../tree/creating-a-restful-api)
 
+**Up Next:** [[Introducing Fluent Assertions]]
+
 **References**  
 [Comparing xUnit.net to other frameworks](https://xunit.github.io/docs/comparisons.html#assertions)  
 [Build web APIs with ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/web-api/index?view=aspnetcore-2.2)  
