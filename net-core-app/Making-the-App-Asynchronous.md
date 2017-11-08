@@ -17,5 +17,7 @@ As part of best practices, we'll also be renaming our asynchronous methods to ha
 
 **Git Tag:** [making-the-app-asynchronous](../tree/making-the-app-asynchronous)
 
+**Up Next:** [[Delegating Data Responsibility]]
+
 **References**   
 [Asynchronous Programming Advice](https://docs.microsoft.com/en-us/dotnet/csharp/async#important-info-and-advice)
