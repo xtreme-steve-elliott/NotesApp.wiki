@@ -133,6 +133,8 @@ Running this test will fail on the response verification because we are not yet 
 
 **Git Tag:** [delegating-data-responsibility](../tree/delegating-data-responsibility)
 
+**Up Next:** [[Introducing an In-Memory Database]]
+
 **References**  
 [The Repository Pattern Explained](http://blog.sapiensworks.com/post/2014/06/02/The-Repository-Pattern-For-Dummies.aspx)  
 [Generic Repository Pattern: .net core](https://garywoodfine.com/generic-repository-pattern-net-core/)  
