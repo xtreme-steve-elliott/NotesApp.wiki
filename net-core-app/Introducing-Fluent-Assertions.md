@@ -52,3 +52,5 @@ x.Should().BeEquivalentTo(y, opt => opt.Excluding(n => n.Id));
 Tells it that `x` should be equivalent to `y` except for the `Id` property.
 
 **Git Tag:** [introducing-fluent-assertions](../tree/introducing-fluent-assertions)
+
+**Up Next:** [[Making the App Asynchronous]]
