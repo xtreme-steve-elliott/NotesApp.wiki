@@ -21,5 +21,7 @@ In this section, we'll be building out three more endpoints, `GetAsync(long id)`
 
 **Git Tag:** [adding-other-endpoints](../tree/adding-other-endpoints)
 
+**Up Next:** [[Adding Integration Tests]]
+
 **References**  
 [InMemory: Improve in-memory key generation (bug)](https://github.com/aspnet/EntityFrameworkCore/issues/6872)
