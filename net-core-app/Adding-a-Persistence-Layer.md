@@ -108,3 +108,5 @@ As you can see, a database and table have automatically been added.
 If we had not made the integration tests use an in-memory database, we would see our tests start failing after some time, as they would not be cleaning up after themselves and would end up not matching our expected values.
 
 **Git Tag:** [adding-a-persistence-layer](../tree/adding-a-persistence-layer)
+
+**Up Next:** [Continuous Integration / Deployment](Home#continuous-integration--deployment)
