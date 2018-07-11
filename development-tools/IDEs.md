@@ -16,5 +16,7 @@ Microsoft provides a free version of Visual Studio 2017 (Community) for .NET Cor
 
 An alternative to the two above IDEs, with much more of a plug-in/extension based implementation of language support, Microsoft provides Visual Studio Code for free [here](https://code.visualstudio.com/). If you plan on using this tool, you should install the [Microsoft's C# plug-in for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp). It can be found by searching for `C#` in the extensions tab.
 
+**Up Next:** [[Deploy Concourse]]
+
 **References**  
 [Working with C# (in VS Code)](https://code.visualstudio.com/Docs/languages/csharp)
