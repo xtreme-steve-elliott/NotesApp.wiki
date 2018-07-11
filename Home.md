@@ -1,1 +1,2 @@
-Welcome to the NotesApp wiki!
+### Development Tools
+[[SDK for .NET Core and dotnet CLI]]
