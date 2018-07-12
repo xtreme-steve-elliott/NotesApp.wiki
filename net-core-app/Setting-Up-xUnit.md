@@ -119,6 +119,8 @@ Make sure to open a new terminal window after doing this. This setting allows th
 
 **Git Tag:** [setting-up-xunit](../tree/setting-up-xunit)
 
+**Up Next:** [[Creating a RESTful API]]
+
 **References**  
 [Getting started with xUnit.net (.NET Core / ASP.NET Core)](https://xunit.github.io/docs/getting-started-dotnet-core)  
 [Issue regarding ulimit](https://github.com/Microsoft/vstest/issues/578)  
