@@ -171,3 +171,5 @@ The `appsettings.json` file is the default configuration file for the project. `
 `Program.cs` contains the `Main` program, which runs a web server built with our `Startup` class. `Startup.cs` is where we'll define a lot of the setup for our database, our injectable classes, and various Cloud Foundry integrations.
 
 **Git Tag:** [setting-up-the-app](../tree/setting-up-the-app)
+
+**Up Next:** [[Setting Up xUnit]]
