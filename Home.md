@@ -9,4 +9,5 @@
 [[Introducing Fluent Assertions]]  
 [[Making the App Asynchronous]]  
 [[Delegating Data Responsibility]]  
-[[Introducing an In-Memory Database]]
+[[Introducing an In-Memory Database]]  
+[[Adding Other Endpoints]]
