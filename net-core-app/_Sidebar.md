@@ -6,3 +6,4 @@
 * [[Making the App Asynchronous]]
 * [[Delegating Data Responsibility]]
 * [[Introducing an In-Memory Database]]
+* [[Adding Other Endpoints]]

@@ -83,6 +83,8 @@ At this point, run your tests again. They should pass. You've successfully added
 
 **Git Tag:** [introducing-an-in-memory-database](../tree/introducing-an-in-memory-database)
 
+**Up Next:** [[Adding Other Endpoints]]
+
 **References**  
 [Configuring DbContext](https://docs.microsoft.com/en-us/ef/core/miscellaneous/configuring-dbcontext)  
 [IDisposable Interface](https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=netcore-2.2)
