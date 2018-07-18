@@ -150,3 +150,5 @@ You should see:
 MySql.Data.MySqlClient.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
 ```
 We need to update our hosted app, since it can't talk to our local MySQL database.
+
+**Up Next:** [[Connect to a DB on CF]]
