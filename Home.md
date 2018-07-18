@@ -17,4 +17,5 @@
 [[Adding a Persistence Layer]]
 
 ### Continuous Integration / Deployment
-[[CI Setup]]
+[[CI Setup]]  
+[[CF Deployment]]
