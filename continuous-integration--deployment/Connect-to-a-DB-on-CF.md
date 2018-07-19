@@ -121,3 +121,5 @@ That's it! Run a `GET` on `https://notes.dev.cfdev.sh/api/notes`. You should see
 ```
 
 **Git Tag:** [deploy-and-connect-to-db-on-cf](../tree/deploy-and-connect-to-db-on-cf)
+
+**Up Next:** [[Smoke Tests]]
