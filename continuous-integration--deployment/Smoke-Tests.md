@@ -146,5 +146,7 @@ Update the pipeline and push up the code.
 
 **Git Tag:** [smoke-tests](../tree/smoke-tests)
 
+**Up Next:** [[Zero-Downtime Deployment]]
+
 **Resources**  
 [Postman Test Scripts](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts)
