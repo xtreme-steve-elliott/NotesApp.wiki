@@ -1,0 +1,55 @@
+<scheme name="VisualStudioDark-Custom" version="142" parent_scheme="Visual Studio Dark">
+  <option name="FONT_SCALE" value="1.0" />
+  <metaInfo>
+    <property name="created">2020-06-16T11:12:38</property>
+    <property name="ide">Rider</property>
+    <property name="ideVersion">2020.1.3.0.0</property>
+    <property name="modified">2020-06-16T11:12:43</property>
+    <property name="originalScheme">VisualStudioDark-Custom</property>
+  </metaInfo>
+  <option name="LINE_SPACING" value="1.2" />
+  <option name="EDITOR_FONT_SIZE" value="12" />
+  <option name="EDITOR_FONT_NAME" value="JetBrains Mono" />
+  <attributes>
+    <option name="ReSharper.CSHARP_CONSTANT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="42c857" />
+      </value>
+    </option>
+    <option name="ReSharper.CSHARP_EVENT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="cddd54" />
+      </value>
+    </option>
+    <option name="ReSharper.CSHARP_EXTENSION_METHOD_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="ff6900" />
+      </value>
+    </option>
+    <option name="ReSharper.CSHARP_FIELD_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="dc67ff" />
+      </value>
+    </option>
+    <option name="ReSharper.CSHARP_METHOD_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="ff9500" />
+      </value>
+    </option>
+    <option name="ReSharper.CSHARP_PROPERTY_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="9c2cff" />
+      </value>
+    </option>
+    <option name="ReSharper.CSHARP_STATIC_FIELD_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="b200ff" />
+      </value>
+    </option>
+    <option name="ReSharper.CSHARP_STATIC_METHOD_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="ffbb00" />
+      </value>
+    </option>
+  </attributes>
+</scheme>
