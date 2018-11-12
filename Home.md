@@ -3,3 +3,6 @@
 [[IDEs]]  
 [[Deploy Concourse]]  
 [[CF Dev]]
+
+### .NET Core App
+[[Setting Up the App]]
