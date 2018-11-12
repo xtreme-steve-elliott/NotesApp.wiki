@@ -1,3 +1,6 @@
 ### Development Tools
 [[SDK for .NET Core and dotnet CLI]]  
 [[IDEs]]
+
+### .NET Core App
+[[Setting Up the App]]
