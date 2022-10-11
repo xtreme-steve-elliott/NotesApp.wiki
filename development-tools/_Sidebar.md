@@ -1,2 +1,2 @@
 #### Development Tools
-* [[SDK for .NET Core and dotnet CLI]]  
+* [[SDK for .NET and dotnet CLI]]  
